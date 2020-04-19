@@ -30,3 +30,45 @@
 * **The Infinite Wastes**
   * 71 Challenges
   * Description: A wasteland of endless sand scarred by long-forgotten wars.
+
+# Achievements
+* **Anticlimactic**
+  * 100% Completion + 1%.
+* **Triple Digits**
+  * Collect Everything.
+* **Environment Skipper**
+  * Visit every Fast Travel location.
+* **No More Distractions**
+  * Finish the Main Quest.
+* **Priorities**
+  * Complete every Side Quest.
+* **Quintessential**
+  * View every Lookout Point.
+* **The True Experience**
+  * Catch every Fish.
+* **Perfect Relationships**
+  * Say the perfect words in every relationship.
+* **What A View**
+  * Light every beacon.
+* **Legendary**
+  * Reforge every Legendary Weapon.
+* **Impossible Odds**
+  * Conquer every Fortress.
+* **Jump Quest Master**
+  * Collect every Feather.
+* **Mask Collector**
+  * Collect every Mask.
+* **The Best Animals**
+  * Catch every Herptile.
+* **!**
+  * Read every Journal Entry.
+* **For The Grind**
+  * Reach Lv 100.
+* **Power Creep**
+  * Finish the Generalist Skill Tree.
+* **Exploitable**
+  * Finish the Speed-Runner Skill Tree.
+* **Master of Loading Screens**
+  * Finish the Completionist Skill Tree.
+* **Counterfeit Decisions**
+  * Unlock every Skill.
