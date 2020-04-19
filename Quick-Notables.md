@@ -1,12 +1,18 @@
 # Max Level: 100 (2125474 / 2125474 EXP)
 
 # Challenges - Total
-* The tale of your epic adventure to save Exuvia. (**10 Challenges**)
-* The tales of your many tasks, journeys, and everything in between across Exuvia. (**144 Challenges**)
-* The best views of Exuvia. Gives a better perspective of your surroundings. (**12 Challenges**)
-* The best part of any epic adventure. (**42 Challenges**)
-* The most memorable moments with your closest companions. (**28 Challenges**)
-* The last line holding back The Mist; repairing the beacons is essential to the safety of Exuvia. (**26 Challenges**)
+* (**10 Challenges**) The tale of your epic adventure to save Exuvia.
+* (**144 Challenges**) The tales of your many tasks, journeys, and everything in between across Exuvia.
+* (**12 Challenges**) The best views of Exuvia. Gives a better perspective of your surroundings. 
+* (**42 Challenges**) The best part of any epic adventure.
+* (**28 Challenges**) The most memorable moments with your closest companions. 
+* (**26 Challenges**) The last line holding back The Mist; repairing the beacons is essential to the safety of Exuvia.
+* (**41 Challenges**) Finish a collection of materials to reforge the most powerful weapons.
+* (**6 Challenges**) The most powerful weapons of Exuvia reforged.
+* (**18 Challenges**) The strongholds of evil in Exuvia.
+* (**32 Challenges**) The most unnecessary collectible in Exuvia.
+* (**24 Challenges**) The most mysterious, fascinating, and magical accessories of Exuvia.
+* (**22 Challenges**) Your research on the reptiles and amphibians of Exuvia.
 
 # Regions
 * **Arrogania**
